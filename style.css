@@ -1,0 +1,5 @@
+body {background-color: rgb(192, 154, 110); }
+.card, .card-body {
+    background-color: azure;
+}
+.card-title, .card-text {color: #000;}
